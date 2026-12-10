@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://khorshadalomratul.github.io/Khorshad-Alom-Ratul/sitemap.xml
